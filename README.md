@@ -19,35 +19,6 @@ Menu chung cho cờ vua và cờ tướng. Thêm game mới bằng cách đăng 
 
 [Tải mã nguồn Game Tool (ZIP)](https://github.com/huyIT203/chesstool/archive/refs/heads/main.zip)
 
-## Cấu trúc source
-
-```text
-launcher.py                         # Khởi tạo ứng dụng và đăng ký game
-game_tool/
-  config.py                         # Đường dẫn dữ liệu và engine
-  shared/
-    infrastructure/                 # Chụp màn hình và nhận ảnh từ tab
-    presentation/                   # Menu, vùng chọn, overlay, theme
-  games/
-    chess/
-      domain.py                     # Thế cờ, tọa độ và nước đi hợp lệ
-      application.py                # Xác nhận và theo dõi thế cờ
-      infrastructure/               # OpenCV, Stockfish, lịch sử, tab
-      presentation/                 # Cửa sổ, bàn cờ, xem lại, worker
-    xiangqi/
-      domain.py                     # Thế cờ và tọa độ cờ tướng
-      application.py                # Trạng thái ván và nước đi đã xác nhận
-      infrastructure/               # OpenCV, Pikafish
-      presentation/                 # Cửa sổ và bàn cờ tướng
-tests/                              # Kiểm thử hồi quy và engine
-```
-
-Domain và application không phụ thuộc PySide6, OpenCV hoặc engine. Các công cụ truy cập hệ thống và engine được đặt ở infrastructure; presentation quản lý hiển thị và tác vụ nền. Khi thêm game, tạo package riêng trong `game_tool/games/` và đăng ký cửa sổ của game đó trong launcher. 
-
-Màu giao diện dùng chung trong `game_tool/shared/palette.py`: Butter Cream `#F5E8D0`, Forest Green `#173F32`, Hot Pink `#FF3EA5`. Theme Qt nằm trong `shared/presentation/theme.py`.
-
-Ứng dụng Windows viết bằng Python để nhận diện bàn cờ trên màn hình bằng MSS và OpenCV, theo dõi trạng thái bằng python-chess và phân tích thế cờ bằng Stockfish.
-
 ## Kiểm thử
 
 1. Mở bàn cờ luyện tập trên màn hình chính (bộ quân Neo của Chess.com hoặc bàn cờ cục bộ).
@@ -55,12 +26,6 @@ Màu giao diện dùng chung trong `game_tool/shared/palette.py`: Butter Cream `
 3. Ứng dụng tự hiệu chỉnh, theo dõi và phân tích bằng Stockfish. Mũi tên hướng dẫn được bật sẵn và cập nhật khi thế cờ thay đổi.
 4. Nếu cửa sổ ứng dụng che bàn cờ, nó sẽ chuyển vị trí hoặc thu nhỏ. Mở lại từ thanh tác vụ để xem ba nước đi và điểm đánh giá theo phía Trắng.
 5. Với vị trí được nhận diện từ giữa ván, dùng **Đổi lượt** hoặc **Đồng bộ FEN** nếu cần chỉnh lượt đi và quyền nhập thành.
-
-## Ghi và xem lại thế cờ
-
-Bấm **Bắt đầu ghi** trước hoặc trong khi theo dõi bàn cờ. Chess Tool lưu các thế cờ đã xác nhận và các nước đi khôi phục được vào thư mục `records/`. Bấm **Dừng ghi** để kết thúc bản ghi, sau đó **Xem lại** để chọn bản ghi theo thời gian và tiến/lùi từng nước. Các bản ghi tồn tại sau khi đóng ứng dụng; gợi ý và đánh giá được đính kèm nếu đã có kết quả tại thời điểm ghi.
-
-Các chức năng hiệu chỉnh, FEN, chọn Stockfish, theo dõi tab trình duyệt và bàn cờ luyện tập nằm trong **Tùy chọn nâng cao**.
 
 ## Cờ tướng
 
