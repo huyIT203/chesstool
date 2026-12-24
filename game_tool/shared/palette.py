@@ -1,0 +1,14 @@
+"""Shared visual identity for the game launcher and all tool interfaces."""
+
+BUTTER_CREAM = "#F5E8D0"
+FOREST_GREEN = "#173F32"
+HOT_PINK = "#FF3EA5"
+
+CREAM_LIGHT = "#FFF7E7"
+FOREST_HOVER = "#285848"
+FOREST_INK = "#102820"
+MUTED_GREEN = "#526B5E"
+CREAM_BORDER = "#CDBFA6"
+PINK_HOVER = "#FF65B5"
+PINK_LIGHT = "#FFD9ED"
+BOARD_GREEN = "#78967D"

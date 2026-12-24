@@ -1,0 +1,12 @@
+.python/
+.venv/
+__pycache__/
+.ruff_cache/
+*.py[cod]
+python-installer.exe
+stockfish/
+pikafish/
+*.7z
+xiangqi_templates/
+records/
+*.zip
