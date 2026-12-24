@@ -4,6 +4,8 @@ Menu chung cho cờ vua và cờ tướng. Thêm game mới bằng cách đăng 
 
 ## Tải về cho Windows
 
+[Tải Game Tool cho Windows](https://github.com/huyIT203/chesstool/releases/latest/download/GameTool-Windows.zip) — giải nén toàn bộ rồi mở GameTool.exe. Tải engine riêng theo hướng dẫn bên dưới.
+
 [Tải mã nguồn Game Tool (ZIP)](https://github.com/huyIT203/chesstool/archive/refs/heads/main.zip)
 
 1. Giải nén tệp ZIP vào một thư mục.

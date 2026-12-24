@@ -10,3 +10,6 @@ pikafish/
 xiangqi_templates/
 records/
 *.zip
+
+build/
+dist/
