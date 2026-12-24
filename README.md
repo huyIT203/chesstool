@@ -2,6 +2,15 @@
 
 Menu chung cho cờ vua và cờ tướng. Thêm game mới bằng cách đăng ký module riêng trong `launcher.py`.
 
+## Tải về cho Windows
+
+[Tải mã nguồn Game Tool (ZIP)](https://github.com/huyIT203/chesstool/archive/refs/heads/main.zip)
+
+1. Giải nén tệp ZIP vào một thư mục.
+2. Cài Python 3.12 hoặc 3.13 từ [python.org](https://www.python.org/downloads/windows/) và chọn **Add Python to PATH**.
+3. Mở PowerShell trong thư mục đã giải nén, chạy `python -m pip install -r requirements.txt`, rồi nhấp đúp `run.bat`.
+4. Tải [Stockfish](https://stockfishchess.org/download/) và [Pikafish](https://github.com/official-pikafish/Pikafish/releases) riêng để dùng tính năng phân tích. Giải nén Stockfish vào `stockfish/` và Pikafish vào `pikafish/` cạnh `launcher.py`. Pikafish cần tệp mạng NNUE đi kèm bản phát hành.
+
 ## Cấu trúc source
 
 ```text
