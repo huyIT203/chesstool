@@ -2,6 +2,16 @@
 
 Menu chung cho cờ vua và cờ tướng. Thêm game mới bằng cách đăng ký module riêng trong `launcher.py`.
 
+## Hình ảnh
+
+Gợi ý nước đi và đánh dấu quân có thể ăn.
+
+![Gợi ý nước đi trên bàn cờ](assets/image/chess2.png)
+
+Kết quả ván luyện tập với bot.
+
+![Kết quả ván luyện tập](assets/image/chess.png)
+
 ## Tải và chạy trên Windows
 
 1. [Tải Game Tool cho Windows](https://github.com/huyIT203/chesstool/releases/latest/download/GameTool-Windows.zip).
