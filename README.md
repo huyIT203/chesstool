@@ -15,11 +15,7 @@ Menu chung cho cờ vua và cờ tướng. Thêm game mới bằng cách đăng 
 
 1. [Tải Game Tool cho Windows](https://github.com/huyIT203/chesstool/releases/latest/download/GameTool-Windows.zip).
 2. Giải nén toàn bộ tệp ZIP vào một thư mục có quyền ghi, sau đó mở **GameTool.exe** trong thư mục vừa giải nén.
-3. Để phân tích và gợi ý nước đi, tải engine cho game bạn muốn dùng:
-   - **Cờ vua:** tải [Stockfish cho Windows](https://stockfishchess.org/download/), giải nén vào thư mục `stockfish/` cạnh `GameTool.exe`.
-   - **Cờ tướng:** tải [Pikafish cho Windows](https://github.com/official-pikafish/Pikafish/releases), đặt file `.exe` và mạng NNUE đi kèm vào thư mục `pikafish/` cạnh `GameTool.exe`.
-
-Bản Windows đã đóng gói Python và các thư viện cần thiết, nên không cần cài Python hay chạy lệnh pip. Không cần tải engine cho game bạn không sử dụng.
+3. Chọn **Cờ vua** hoặc **Cờ tướng**. Ứng dụng tự chạy Stockfish hoặc Pikafish khi cần phân tích. Bản Windows đã bao gồm cả hai engine, mạng NNUE và Python.
 
 [Tải mã nguồn Game Tool (ZIP)](https://github.com/huyIT203/chesstool/archive/refs/heads/main.zip)
 

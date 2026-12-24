@@ -5,7 +5,7 @@ a = Analysis(
     ['launcher.py'],
     pathex=[],
     binaries=[],
-    datas=[('assets', 'assets'), ('reference-neo', 'reference-neo')],
+    datas=[('assets', 'assets'), ('reference-neo', 'reference-neo'), ('stockfish/stockfish', 'stockfish'), ('pikafish', 'pikafish')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
