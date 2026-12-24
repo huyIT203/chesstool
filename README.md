@@ -6,8 +6,8 @@ Menu chung cho cờ vua và cờ tướng. Thêm game mới bằng cách đăng 
 
 <table>
   <tr>
-    <td align="center"><img src="assets/image/chess2.png" width="360" alt="Gợi ý nước đi trên bàn cờ"><br>Gợi ý nước đi</td>
-    <td align="center"><img src="assets/image/chess.png" width="360" alt="Kết quả ván luyện tập với bot"><br>Kết quả ván luyện tập</td>
+    <td align="center"><img src="assets/image/chess2.png" width="360" alt="Gợi ý nước đi trên bàn cờ"></td>
+    <td align="center"><img src="assets/image/chess.png" width="360" alt="Kết quả ván luyện tập với bot"></td>
   </tr>
 </table>
 
