@@ -65,7 +65,7 @@ class XiangqiWindow(QMainWindow):
         self.record = GameRecord()
         self.recovery = None
         self.recovery_key = None
-        self.setWindowTitle("Cờ tướng — Game Tool")
+        self.setWindowTitle("Cờ tướng — Qbit")
         self.resize(390, 380)
         self.session = session if session is not None else XiangqiSession()
         self.executor = ThreadPoolExecutor(max_workers=1)

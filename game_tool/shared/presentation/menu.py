@@ -38,7 +38,7 @@ class GameTile(QToolButton):
 class GameMenu(QMainWindow):
     def __init__(self, games):
         super().__init__()
-        self.setWindowTitle("Game Tool")
+        self.setWindowTitle("Qbit")
         rows = (len(games) + 1) // 2
         self.resize(405, min(650, 104 + rows * 198))
         self.active_game = None
@@ -47,7 +47,7 @@ class GameMenu(QMainWindow):
         layout = QVBoxLayout(root)
         layout.setContentsMargins(26, 26, 26, 26)
         layout.setSpacing(14)
-        title = QLabel("Game Tool")
+        title = QLabel("Qbit")
         title.setObjectName("title")
         header = QHBoxLayout()
         header.addWidget(title, 1)
