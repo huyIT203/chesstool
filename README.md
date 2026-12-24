@@ -2,16 +2,17 @@
 
 Menu chung cho cờ vua và cờ tướng. Thêm game mới bằng cách đăng ký module riêng trong `launcher.py`.
 
-## Tải về cho Windows
+## Tải và chạy trên Windows
 
-[Tải Game Tool cho Windows](https://github.com/huyIT203/chesstool/releases/latest/download/GameTool-Windows.zip) — giải nén toàn bộ rồi mở GameTool.exe. Tải engine riêng theo hướng dẫn bên dưới.
+1. [Tải Game Tool cho Windows](https://github.com/huyIT203/chesstool/releases/latest/download/GameTool-Windows.zip).
+2. Giải nén toàn bộ tệp ZIP vào một thư mục có quyền ghi, sau đó mở **GameTool.exe** trong thư mục vừa giải nén.
+3. Để phân tích và gợi ý nước đi, tải engine cho game bạn muốn dùng:
+   - **Cờ vua:** tải [Stockfish cho Windows](https://stockfishchess.org/download/), giải nén vào thư mục `stockfish/` cạnh `GameTool.exe`.
+   - **Cờ tướng:** tải [Pikafish cho Windows](https://github.com/official-pikafish/Pikafish/releases), đặt file `.exe` và mạng NNUE đi kèm vào thư mục `pikafish/` cạnh `GameTool.exe`.
+
+Bản Windows đã đóng gói Python và các thư viện cần thiết, nên không cần cài Python hay chạy lệnh pip. Không cần tải engine cho game bạn không sử dụng.
 
 [Tải mã nguồn Game Tool (ZIP)](https://github.com/huyIT203/chesstool/archive/refs/heads/main.zip)
-
-1. Giải nén tệp ZIP vào một thư mục.
-2. Cài Python 3.12 hoặc 3.13 từ [python.org](https://www.python.org/downloads/windows/) và chọn **Add Python to PATH**.
-3. Mở PowerShell trong thư mục đã giải nén, chạy `python -m pip install -r requirements.txt`, rồi nhấp đúp `run.bat`.
-4. Tải [Stockfish](https://stockfishchess.org/download/) và [Pikafish](https://github.com/official-pikafish/Pikafish/releases) riêng để dùng tính năng phân tích. Giải nén Stockfish vào `stockfish/` và Pikafish vào `pikafish/` cạnh `launcher.py`. Pikafish cần tệp mạng NNUE đi kèm bản phát hành.
 
 ## Cấu trúc source
 
@@ -42,21 +43,6 @@ Màu giao diện dùng chung trong `game_tool/shared/palette.py`: Butter Cream `
 
 Ứng dụng Windows viết bằng Python để nhận diện bàn cờ trên màn hình bằng MSS và OpenCV, theo dõi trạng thái bằng python-chess và phân tích thế cờ bằng Stockfish.
 
-## Chạy ứng dụng
-
-Sử dụng Python 3.12 hoặc 3.13. Nếu Python đã được cài trong thư mục dự án:
-
-Nhấp đúp `run.bat` để mở ứng dụng. Hoặc chạy bằng PowerShell:
-
-```powershell
-.\.python\python.exe -m pip install -r requirements.txt
-.\.python\python.exe launcher.py
-```
-
-Nếu dùng Python hệ thống, thay `.\.python\python.exe` bằng `python`.
-
-Tải Stockfish từ [trang chính thức](https://stockfishchess.org/download/), giải nén và chọn file `.exe` trong ứng dụng. Nếu giải nén vào thư mục `stockfish/` cạnh `app.py`, ứng dụng sẽ tự tìm engine.
-
 ## Kiểm thử
 
 1. Mở bàn cờ luyện tập trên màn hình chính (bộ quân Neo của Chess.com hoặc bàn cờ cục bộ).
@@ -85,14 +71,6 @@ Chọn **Cờ tướng** ở menu. Bàn cờ cục bộ hỗ trợ luyện tập
 Engine dùng bản Windows trong thư mục `pikafish/`. [Pikafish](https://github.com/official-pikafish/Pikafish)
 
 Dùng bàn cờ luyện tập cục bộ hoặc ván đã kết thúc để kiểm thử.
-
-Chạy kiểm thử hồi quy tự động trên ảnh SVG mô phỏng (không cần mở bàn cờ hay Stockfish):
-
-```powershell
-.\.python\python.exe -m unittest discover -s tests -v
-```
-
-Bộ kiểm thử bao gồm bốn bảng màu, hai chiều nhìn, ba kích thước, tô sáng nước vừa đi, nhiễu và che ô, hiệu chỉnh sai, nhập thành, bắt tốt qua đường, phong cấp, khôi phục nước đi và đồng bộ FEN thủ công trên giao diện offscreen.
 
 ## Giới hạn MVP
 
