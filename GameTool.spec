@@ -33,7 +33,7 @@ exe = EXE(
     codesign_identity=None,
     entitlements_file=None,
     icon=['assets/game-tool-bordered.ico'],
-    contents_directory='.',
+    contents_directory='_internal',
 )
 coll = COLLECT(
     exe,
