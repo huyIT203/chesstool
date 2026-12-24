@@ -4,13 +4,12 @@ Menu chung cho cờ vua và cờ tướng. Thêm game mới bằng cách đăng 
 
 ## Hình ảnh
 
-Gợi ý nước đi và đánh dấu quân có thể ăn.
-
-![Gợi ý nước đi trên bàn cờ](assets/image/chess2.png)
-
-Kết quả ván luyện tập với bot.
-
-![Kết quả ván luyện tập](assets/image/chess.png)
+<table>
+  <tr>
+    <td align="center"><img src="assets/image/chess2.png" width="360" alt="Gợi ý nước đi trên bàn cờ"><br>Gợi ý nước đi</td>
+    <td align="center"><img src="assets/image/chess.png" width="360" alt="Kết quả ván luyện tập với bot"><br>Kết quả ván luyện tập</td>
+  </tr>
+</table>
 
 ## Tải và chạy trên Windows
 
